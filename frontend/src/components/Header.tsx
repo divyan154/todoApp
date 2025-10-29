@@ -1,28 +1,29 @@
-import { Heading, Flex, Separator } from "@chakra-ui/react";
+import { Heading, Flex, Box, Container } from "@chakra-ui/react";
+import { FiCheckSquare } from "react-icons/fi";
 
 const Header = () => {
   return (
-    <Flex
+    <Box
       as="nav"
-      align="center"
-      justify="space-between"
-      wrap="wrap"
-      padding="1rem"
-      bg="gray.400"
+      bg="blue.600"
+      color="white"
       width="100%"
       position="fixed"
       top="0"
       left="0"
       right="0"
       zIndex="1000"
+      boxShadow="md"
     >
-      <Flex align="center" as="nav" mr={5}>
-        <Heading as="h1" size="sm">
-          Todos
-        </Heading>
-        <Separator />
-      </Flex>
-    </Flex>
+      <Container maxW="container.xl">
+        <Flex align="center" padding="1.25rem" gap={3}>
+          <FiCheckSquare size={28} />
+          <Heading as="h1" size="xl" fontWeight="bold">
+            TodoApp
+          </Heading>
+        </Flex>
+      </Container>
+    </Box>
   );
 };
 
